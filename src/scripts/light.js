@@ -1,2 +1,1 @@
-import * as THREE form 'three'
-import{sk}
+import * as THREE from 'three'
